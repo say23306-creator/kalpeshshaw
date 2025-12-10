@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "c:/Users/Arihant/OneDrive/Desktop/epec/49_50_51_52_53_G9_AIDS_A3/epec-website/epec-website/src/images/isssw/jhsaudhu",
+      "program": "c:/Users/Arihant/OneDrive/Desktop/epec/49_50_51_52_53_G9_AIDS_A3/epec-website/epec-website/src/images/isssw/jhsaudhu/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
